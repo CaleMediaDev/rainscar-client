@@ -3,13 +3,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.35/Rainscar-Setup.exe"><img src="images/download.png" width="350" alt="Download Rainscar for Windows"></a><br>
+  <a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.36/Rainscar-Setup.exe"><img src="images/download.png" width="350" alt="Download Rainscar for Windows"></a><br>
   <sub>Windows 10 or 11 · 64-bit · 147 MB</sub>
 </p>
 
 ## Join your friends on Breakwater Island
 
-1. **[Download Rainscar](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.35/Rainscar-Setup.exe)** and open **Rainscar-Setup.exe** from your Downloads folder.
+1. **[Download Rainscar](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.36/Rainscar-Setup.exe)** and open **Rainscar-Setup.exe** from your Downloads folder.
 2. Click **Install**. Leave **Open Rainscar** checked and click **Finish**.
 3. Leave **Breakwater Island (Internet)** selected and click the gold **Join** button once. Let the game load and keep the launcher open while you play.
 
@@ -31,6 +31,26 @@
 **Pack for the trip.** You start with a Tidebow, 18 arrows, two water jars and two meals. You’re safe from PvP and dinosaur bites in town. Shooting and building are disabled inside the safe zone.
 
 **Open PvP starts outside the harbor.** Check the map and watch the warning under your location. If you fall, follow the pack marker to recover your gear. You keep your skills and equipped armor.
+
+## Who's bringing dinner?
+
+<p align="center">
+  <img src="images/angler.jpg" width="49%" alt="Fishing off the Breakwater pier with a bite on the line">
+  <img src="images/field.jpg" width="49%" alt="Wheat and carrots growing beside a hen coop and goat pen">
+</p>
+
+**Press K, then 3 for Farm.** Craft a fishing rod and head to the harbor pier. Equip the rod, click once to cast, and wait for **REEL NOW** before clicking again. Try the pond for trout, or sail into deep water in search of a Giltfin. The harbor market will trade you Cindrium for one.
+
+**Find a sunny patch outside town.** Place a garden bed, select wheat or carrot seeds, then press **E** to plant. Press **E** again with water in your pack. Check **O → Farm** for harvest times and compass directions.
+
+<p align="center">
+  <img src="images/hen.jpg" width="49%" alt="A hen and three fresh eggs in the coop">
+  <img src="images/goat0.jpg" width="49%" alt="A goat at the fence in a forest clearing">
+</p>
+
+**Bring home a chick or a goat kid.** Trade eight berries or twelve fiber at the harbor market. Place a coop or pen, stock it and feed wheat. Collect eggs and milk, grill fish over a campfire, or make a hearty breakfast for the tribe.
+
+Watered gardens and fed animals keep growing while you're away. The harvest waits for you. Log in within seven days to keep your base.
 
 ## The Lost Sanctuaries
 
@@ -148,7 +168,7 @@ Going from the volcano to the reef? Try a **Dune** hood for the heat and **Reef*
 
 **Go island hopping.** Press **M** to find Sunfall Cay, Mossback Isle and Ember Key. Swim out until you see **Launch sailboat**, then tap **E**. Look for new dinosaurs and resources on each shore.
 
-<p align="center"><b><a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.35/Rainscar-Setup.exe">Download Rainscar for Windows</a></b></p>
+<p align="center"><b><a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.36/Rainscar-Setup.exe">Download Rainscar for Windows</a></b></p>
 
 <details>
 <summary><b>Need help getting in?</b></summary>
@@ -156,7 +176,7 @@ Going from the volcano to the reef? Try a **Dune** hood for the heat and **Reef*
 - **Can't find the download?** Press **Ctrl + J** in your browser and choose **Show in folder** next to Rainscar.
 - **Already have the game?** Run the installer once to add the desktop shortcut. Your existing launcher still works.
 - **Can't find the shortcut?** Open **Start** and search for **Rainscar**. If another shortcut already had that name, look for **Rainscar Play**.
-- **Got a ZIP instead?** [Get the Windows installer here](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.35/Rainscar-Setup.exe).
+- **Got a ZIP instead?** [Get the Windows installer here](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.36/Rainscar-Setup.exe).
 - **Disconnected?** Click **Join** again. If the island is offline, try again later.
 
 </details>
