@@ -3,13 +3,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.33/Rainscar-Setup.exe"><img src="images/download.png" width="350" alt="Download Rainscar for Windows"></a><br>
+  <a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.34/Rainscar-Setup.exe"><img src="images/download.png" width="350" alt="Download Rainscar for Windows"></a><br>
   <sub>Windows 10 or 11 · 64-bit · 147 MB</sub>
 </p>
 
 ## Join your friends on Breakwater Island
 
-1. **[Download Rainscar](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.33/Rainscar-Setup.exe)** and open **Rainscar-Setup.exe** from your Downloads folder.
+1. **[Download Rainscar](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.34/Rainscar-Setup.exe)** and open **Rainscar-Setup.exe** from your Downloads folder.
 2. Click **Install**. Leave **Open Rainscar** checked and click **Finish**.
 3. Leave **Breakwater Island (Internet)** selected and click the gold **Join** button once. Let the game load and keep the launcher open while you play.
 
@@ -31,6 +31,28 @@
 **Pack for the trip.** You start with a Tidebow, 18 arrows, two water jars and two meals. You’re safe from PvP and dinosaur bites in town. Shooting and building are disabled inside the safe zone.
 
 **Open PvP starts outside the harbor.** Check the map and watch the warning under your location. If you fall, follow the pack marker to recover your gear. You keep your skills and equipped armor.
+
+## Find your tribe
+
+<p align="center">
+  <img src="images/tribe.jpg" width="49%" alt="Tribe members at Breakwater Harbor">
+  <img src="images/herd.jpg" width="49%" alt="Pairing a Sunfire Sailrunner with a Moonstone Sailrunner">
+</p>
+
+**Press O** to open the island board. On a controller, hold **LB** and tap **Y**.
+
+- **Meet at the harbor.** Invite friends within 15 meters. Up to eight players share doors, chests, reef habitats and defenses. Friendly fire is off within your tribe. Keep personal items in your vault.
+- **Set your price.** Trade at a stall or list goods from your pack. Stay in town until another survivor buys them.
+- **Raise a herd.** Tame two unrelated adults of the same species. Bring them within 12 meters and spend eight berries to hatch a youngster. Will it inherit a rare coat or be your fastest ride yet?
+
+## Follow the tracks
+
+<p align="center">
+  <img src="images/tideline.jpg" width="49%" alt="Waves along the sunny Breakwater shoreline">
+  <img src="images/elder2.jpg" width="49%" alt="Cinderjaw on the slopes of Cinder Cone">
+</p>
+
+Watch the grass bend and look for fresh prints in sand or snow. Listen for alarm calls. Ready for a bigger hunt? Pick **World bosses** on the island board and track **Cinderjaw** or **the Pale Huntress**. Both get fiercer at half health. Nearby tribe members earn assist XP, and you have 90 seconds to grab the spoils.
 
 ## Suit up for the island
 
@@ -106,7 +128,7 @@ Going from the volcano to the reef? Try a **Dune** hood for the heat and **Reef*
 
 **Go island hopping.** Press **M** to find Sunfall Cay, Mossback Isle and Ember Key. Swim out until you see **Launch sailboat**, then tap **E**. Look for new dinosaurs and resources on each shore.
 
-<p align="center"><b><a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.33/Rainscar-Setup.exe">Download Rainscar for Windows</a></b></p>
+<p align="center"><b><a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.34/Rainscar-Setup.exe">Download Rainscar for Windows</a></b></p>
 
 <details>
 <summary><b>Need help getting in?</b></summary>
@@ -114,7 +136,7 @@ Going from the volcano to the reef? Try a **Dune** hood for the heat and **Reef*
 - **Can't find the download?** Press **Ctrl + J** in your browser and choose **Show in folder** next to Rainscar.
 - **Already have the game?** Run the installer once to add the desktop shortcut. Your existing launcher still works.
 - **Can't find the shortcut?** Open **Start** and search for **Rainscar**. If another shortcut already had that name, look for **Rainscar Play**.
-- **Got a ZIP instead?** [Get the Windows installer here](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.33/Rainscar-Setup.exe).
+- **Got a ZIP instead?** [Get the Windows installer here](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.34/Rainscar-Setup.exe).
 - **Disconnected?** Click **Join** again. If the island is offline, try again later.
 
 </details>
