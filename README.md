@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="images/rainscar.jpg" width="100%" alt="Rainscar — Breakwater Island. The herd is running. You should too.">
+  <img src="images/dinos-and-war.jpg" width="100%" alt="Dinos and War — Breakwater Island. The herd is running. You should too.">
 </p>
 
 <p align="center">
-  <a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.40/Rainscar-Setup.exe"><img src="images/download.png" width="350" alt="Download Rainscar for Windows"></a><br>
+  <a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.41/Dinos-and-War-Setup.exe"><img src="images/download.png" width="350" alt="Download Dinos and War for Windows"></a><br>
   <sub>Windows 10 or 11 · 64-bit · 147 MB</sub>
 </p>
 
@@ -11,11 +11,13 @@
 
 **Up to 100 players can share the island.** Bring your tribe, race to the ruins or meet up for a trade on the pier. If the island is full, try joining again when a spot opens.
 
-1. **[Download Rainscar](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.40/Rainscar-Setup.exe)** and open **Rainscar-Setup.exe** from your Downloads folder.
-2. Click **Install**. Leave **Open Rainscar** checked and click **Finish**.
+1. **[Download Dinos and War](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.41/Dinos-and-War-Setup.exe)** and open **Dinos-and-War-Setup.exe** from your Downloads folder.
+2. Click **Install**. Leave **Open Dinos and War** checked and click **Finish**.
 3. Leave **Breakwater Island (Internet)** selected and click the gold **Join** button once. Let the game load and keep the launcher open while you play.
 
-**Next time, double-click Rainscar on your desktop.** It checks for updates automatically.
+**Returning from Rainscar?** Open your usual shortcut once to update. Your character, tribe and base are still on Breakwater Island. The installer-created shortcut will be renamed **Dinos and War**.
+
+**Next time, double-click Dinos and War on your desktop.** It checks for updates automatically.
 
 <p align="center">
   <img src="images/join.png" width="460" alt="The launcher with Breakwater Island selected. Click the gold Join button on the right.">
@@ -227,15 +229,15 @@ Going from the volcano to the reef? Try a **Dune** hood for the heat and **Reef*
 
 **Go island hopping.** Press **M** to find Sunfall Cay, Mossback Isle and Ember Key. Swim out until you see **Launch sailboat**, then tap **E**. Look for new dinosaurs and resources on each shore.
 
-<p align="center"><b><a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.40/Rainscar-Setup.exe">Download Rainscar for Windows</a></b></p>
+<p align="center"><b><a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.41/Dinos-and-War-Setup.exe">Download Dinos and War for Windows</a></b></p>
 
 <details>
 <summary><b>Need help getting in?</b></summary>
 
-- **Can't find the download?** Press **Ctrl + J** in your browser and choose **Show in folder** next to Rainscar.
+- **Can't find the download?** Press **Ctrl + J** in your browser and choose **Show in folder** next to Dinos and War.
 - **Already have the game?** Run the installer once to add the desktop shortcut. Your existing launcher still works.
-- **Can't find the shortcut?** Open **Start** and search for **Rainscar**. If another shortcut already had that name, look for **Rainscar Play**.
-- **Got a ZIP instead?** [Get the Windows installer here](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.40/Rainscar-Setup.exe).
+- **Can't find the shortcut?** Open **Start** and search for **Dinos and War**. If another shortcut already had that name, look for **Dinos and War Play**.
+- **Got a ZIP instead?** [Get the Windows installer here](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.41/Dinos-and-War-Setup.exe).
 - **Disconnected?** Click **Join** again. If the island is offline, try again later.
 
 </details>
