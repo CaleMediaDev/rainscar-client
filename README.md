@@ -1,35 +1,57 @@
-# Rainscar
+<p align="center">
+  <img src="images/rainscar.jpg" width="100%" alt="Rainscar — Breakwater Island. The herd is running. You should too.">
+</p>
 
-[**Download Rainscar for Windows x64**](https://github.com/CaleMediaDev/rainscar-client/releases/latest) · Choose the **Rainscar-Client** ZIP under **Assets**.
+<p align="center">
+  <a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.26/Rainscar-Client-0.26.zip"><img src="images/download.png" width="350" alt="Download Rainscar for Windows"></a><br>
+  <sub>Windows 10 or 11 · 64-bit · 147 MB</sub>
+</p>
 
-**Already playing?** Close the game and launcher, then reopen **RainscarJoin.exe**. Let the update finish before joining Breakwater Island. The launcher checks for updates each time it opens.
+## Join your friends on Breakwater Island
 
-## Join Breakwater Island
+1. **[Download the game](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.26/Rainscar-Client-0.26.zip)** and wait for it to finish.
+2. Open **Downloads**. Right-click **Rainscar-Client-0.26.zip**, choose **Extract All**, then click **Extract**.
+3. Open the new **Rainscar-Client-0.26** folder. Double-click **RainscarJoin** (you may see **RainscarJoin.exe**).
+4. Leave **Breakwater Island (Internet)** selected and click the gold **Join** button. The game opens automatically. Keep the launcher open while you play.
 
-1. Download the latest client ZIP, right-click it and choose **Extract All**.
-2. Open the extracted folder and run **RainscarJoin.exe**. Keep the **Game** folder beside it.
-3. Select **Breakwater Island (Internet)** and press **Join**. Keep the launcher open while playing. You can join the public island without a code or VPN.
+<p align="center">
+  <img src="images/join.png" width="460" alt="The launcher with Breakwater Island selected. Click the gold Join button on the right.">
+</p>
 
-## Automatic updates
+**Already playing?** Close the game and launcher, then open **RainscarJoin** again. It checks for updates for you.
 
-If you have version 0.13 or earlier, download the latest client ZIP once and extract it into a new folder. Use **RainscarJoin.exe** from that folder each time you play.
+## Your first day on the island
 
-The launcher downloads the full ZIP, verifies the update signature and file hashes, then opens the new version. If GitHub is unavailable, the launcher uses the installed copy. Updates run only when you open the launcher.
+<p align="center">
+  <img src="images/explorer.jpg" width="49%" alt="An explorer finds a Sailrunner grazing beside camp">
+  <img src="images/lodge.jpg" width="49%" alt="A timber lodge with a shaded porch in the palms">
+</p>
 
-## Private islands
+**Make camp.** Pick up stone and wood with **E**, craft your first tools with **K** and press **J** to start building. Leave a little room on the porch for your crew.
 
-For a friend's island on the same LAN or private VPN, use **Find LAN** or enter the host's private IPv4 address. The host can click **Copy address**. Over a VPN, use the host's VPN address. The launcher remembers the last address.
+<p align="center">
+  <img src="images/waterfall.jpg" width="49%" alt="A hidden waterfall in the jungle">
+  <img src="images/riftjaw.jpg" width="49%" alt="A Riftjaw on the move among the ferns">
+</p>
 
-**Private network sharing is automatic and upload is uncapped.** In private mode the client offers to relay public world updates to other players. This can use significant data. Relay peers can see each other's private network addresses. Only join hosts you trust. Close the game or select **Disconnect** to stop sharing. Public Breakwater Island sessions use a direct connection and do not relay data for other players.
+**Watch the herd.** A quiet walk to the waterfall can turn into a chase. Riftjaw hunts other dinosaurs, and some of them turn around and fight back.
 
-## Mouse sensitivity
+<p align="center">
+  <img src="images/sailing.jpg" width="49%" alt="Sailing across open water toward Sunfall Cay">
+  <img src="images/sunhorn.jpg" width="49%" alt="A Sunhorn lowering its horns on the beach">
+</p>
 
-Press **Esc → Settings → Mouse sensitivity**. Start at 100% and try 50% for a high-DPI mouse. This setting is independent of stick sensitivity.
+**Go island hopping.** Press **M** to find Sunfall Cay, Mossback Isle and Ember Key. Swim out until you see **Launch sailboat**, then tap **E**. Look for new dinosaurs and resources on each shore.
 
-## Getting started
+<p align="center"><b><a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.26/Rainscar-Client-0.26.zip">Download Rainscar for Windows</a></b></p>
 
-Press **I** for inventory, **K** for crafting, **J** for building and **M** for the map. See **CONTROLS.txt** in the extracted folder for Xbox and keyboard controls.
+<details>
+<summary><b>Need help getting in?</b></summary>
 
-After a server restart, click **Join** again. The launcher remembers the island’s identity on first use. If it changes, check with your host. Keep profile files private.
+- **Can't find the download?** Press **Ctrl + J** in your browser and choose **Show in folder** next to Rainscar.
+- **See another folder with the same name?** Open it until you see **RainscarJoin** and **Game** together. Keep them together.
+- **Downloaded a folder called rainscar-client-main?** That's the GitHub page. [Get the game here](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.26/Rainscar-Client-0.26.zip).
+- **Disconnected?** Click **Join** again. If the island is offline, try again later.
+- **Still on version 0.13 or earlier?** Download the game above and extract it into a new folder once.
 
-The Windows executables have no Authenticode signature. This client requires Windows 10 or 11 x64, Direct3D 11 and .NET Framework 4.8. The game is distributed through [Releases](https://github.com/CaleMediaDev/rainscar-client/releases/latest). GitHub’s source archives contain only the repository documentation.
+</details>
