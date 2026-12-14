@@ -3,13 +3,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.30/Rainscar-Setup.exe"><img src="images/download.png" width="350" alt="Download Rainscar for Windows"></a><br>
+  <a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.31/Rainscar-Setup.exe"><img src="images/download.png" width="350" alt="Download Rainscar for Windows"></a><br>
   <sub>Windows 10 or 11 · 64-bit · 147 MB</sub>
 </p>
 
 ## Join your friends on Breakwater Island
 
-1. **[Download Rainscar](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.30/Rainscar-Setup.exe)** and open **Rainscar-Setup.exe** from your Downloads folder.
+1. **[Download Rainscar](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.31/Rainscar-Setup.exe)** and open **Rainscar-Setup.exe** from your Downloads folder.
 2. Click **Install**. Leave **Open Rainscar** checked and click **Finish**.
 3. Leave **Breakwater Island (Internet)** selected and click the gold **Join** button once. Let the game load and keep the launcher open while you play.
 
@@ -30,7 +30,17 @@
 
 **Pack for the trip.** You start with a Tidebow, 18 arrows, two water jars and two meals. You’re safe from PvP and dinosaur bites in town. Shooting and building are disabled inside the safe zone.
 
-**Open PvP starts outside the harbor.** Check the map and watch the warning under your location. If you fall, follow the pack marker to recover your gear. You keep your skills.
+**Open PvP starts outside the harbor.** Check the map and watch the warning under your location. If you fall, follow the pack marker to recover your gear. You keep your skills and equipped armor.
+
+## Suit up for the island
+
+<img src="images/outfits.jpg" width="100%" alt="Fur, Dune, Hide, Reef and Alloy armor in Breakwater Harbor">
+
+**Press N to open Armor.** Pick a set with **1–5** and a piece with **↑ / ↓**. Press **Enter** to craft and **Enter** again to wear it. Press **P** to pin the shopping list or **U** to take a piece off. Your equipped armor stays on if you fall.
+
+Going from the volcano to the reef? Try a **Dune** hood for the heat and **Reef** fins to swim faster. Swap in a **Fur** coat for Frostspine. A full **Hide** set takes 31% off close hits. **Alloy** cuts ranged hits by 45%, but the full suit weighs 24 kg and slows you down by 16%.
+
+<img src="images/armor.jpg" width="100%" alt="Compare an Alloy plate with your worn fur coat before making a swap">
 
 ## From the sky to the seafloor
 
@@ -71,7 +81,7 @@
 
 **Go farther between meals.** Full food and water last about two hours, even at a sprint. Out in the cold of Frostspine, that drops to about 30 minutes. Get under a roof or put on a fur coat to stay warm.
 
-**Make a coat before heading north.** Collect two pelts from fallen dinosaurs and gather five fiber. Press **K** and choose **Field kit**. Once you’ve crafted a coat, open your inventory, select it and choose **Wear**.
+**Make a coat before heading north.** Collect two pelts from fallen dinosaurs and gather five fiber. Press **N**, pick **Fur** and **Chest**, then craft and equip the coat.
 
 ## Your first day on the island
 
@@ -96,7 +106,7 @@
 
 **Go island hopping.** Press **M** to find Sunfall Cay, Mossback Isle and Ember Key. Swim out until you see **Launch sailboat**, then tap **E**. Look for new dinosaurs and resources on each shore.
 
-<p align="center"><b><a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.30/Rainscar-Setup.exe">Download Rainscar for Windows</a></b></p>
+<p align="center"><b><a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.31/Rainscar-Setup.exe">Download Rainscar for Windows</a></b></p>
 
 <details>
 <summary><b>Need help getting in?</b></summary>
@@ -104,7 +114,7 @@
 - **Can't find the download?** Press **Ctrl + J** in your browser and choose **Show in folder** next to Rainscar.
 - **Already have the game?** Run the installer once to add the desktop shortcut. Your existing launcher still works.
 - **Can't find the shortcut?** Open **Start** and search for **Rainscar**. If another shortcut already had that name, look for **Rainscar Play**.
-- **Got a ZIP instead?** [Get the Windows installer here](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.30/Rainscar-Setup.exe).
+- **Got a ZIP instead?** [Get the Windows installer here](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.31/Rainscar-Setup.exe).
 - **Disconnected?** Click **Join** again. If the island is offline, try again later.
 
 </details>
