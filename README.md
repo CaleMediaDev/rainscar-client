@@ -1,24 +1,26 @@
 # Rainscar
 
-[**Download Rainscar 0.14 for Windows x64 (53.4 MB)**](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.14/Rainscar-Client-0.14.zip) · [Release notes and checksum](https://github.com/CaleMediaDev/rainscar-client/releases/tag/v0.14)
+[**Download Rainscar for Windows x64**](https://github.com/CaleMediaDev/rainscar-client/releases/latest) · Choose the **Rainscar-Client** ZIP under **Assets**.
 
-Join a friend’s island on the same LAN or private VPN. **No invite code is needed.** This client works with host 0.13. Anyone who can reach the host on that private network can join.
+**Already playing?** Close the game and launcher, then reopen **RainscarJoin.exe**. Let the update finish before joining Breakwater Island. The launcher checks for updates each time it opens.
+
+## Join Breakwater Island
+
+1. Download the latest client ZIP, right-click it and choose **Extract All**.
+2. Open the extracted folder and run **RainscarJoin.exe**. Keep the **Game** folder beside it.
+3. Select **Breakwater Island (Internet)** and press **Join**. Keep the launcher open while playing. You can join the public island without a code or VPN.
 
 ## Automatic updates
 
-Already using 0.13 or earlier? Download the ZIP above once, extract it into a new folder and use **RainscarJoin.exe** from that folder each time you play. You can make a desktop shortcut to it.
+If you have version 0.13 or earlier, download the latest client ZIP once and extract it into a new folder. Use **RainscarJoin.exe** from that folder each time you play.
 
-The launcher checks for a newer release when it opens. If an update is available, it downloads the full ZIP, verifies the update signature and file hashes, then opens the new version. The launcher uses the installed copy if GitHub is unavailable. There is no update service running in the background.
+The launcher downloads the full ZIP, verifies the update signature and file hashes, then opens the new version. If GitHub is unavailable, the launcher uses the installed copy. Updates run only when you open the launcher.
 
-## Join a game
+## Private islands
 
-1. Download **Rainscar-Client-0.14.zip** above. Right-click it and choose **Extract All**.
-2. Open the extracted folder and run **RainscarJoin.exe**. Keep the **Game** folder beside it.
-3. Select the island from the list and click **Join**. A single LAN result is selected automatically on first use. Keep the launcher open while you play.
+For a friend's island on the same LAN or private VPN, use **Find LAN** or enter the host's private IPv4 address. The host can click **Copy address**. Over a VPN, use the host's VPN address. The launcher remembers the last address.
 
-If the island does not appear, click **Refresh** or enter the host’s private IPv4 address in the same box. Your host can click **Copy address**. Over a VPN, use the host’s VPN address. The launcher remembers the last address.
-
-**Network sharing is automatic and upload is uncapped.** While playing, the client offers to relay public world updates to other players. This can use significant data. Relay peers can see each other’s private network addresses. Only join hosts you trust. Close the game or select **Disconnect** to stop sharing.
+**Private network sharing is automatic and upload is uncapped.** In private mode the client offers to relay public world updates to other players. This can use significant data. Relay peers can see each other's private network addresses. Only join hosts you trust. Close the game or select **Disconnect** to stop sharing. Public Breakwater Island sessions use a direct connection and do not relay data for other players.
 
 ## Mouse sensitivity
 
