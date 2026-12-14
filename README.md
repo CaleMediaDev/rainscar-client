@@ -3,22 +3,21 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.26/Rainscar-Client-0.26.zip"><img src="images/download.png" width="350" alt="Download Rainscar for Windows"></a><br>
+  <a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.26/Rainscar-Setup.exe"><img src="images/download.png" width="350" alt="Download Rainscar for Windows"></a><br>
   <sub>Windows 10 or 11 · 64-bit · 147 MB</sub>
 </p>
 
 ## Join your friends on Breakwater Island
 
-1. **[Download the game](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.26/Rainscar-Client-0.26.zip)** and wait for it to finish.
-2. Open **Downloads**. Right-click **Rainscar-Client-0.26.zip**, choose **Extract All**, then click **Extract**.
-3. Open the new **Rainscar-Client-0.26** folder. Double-click **RainscarJoin** (you may see **RainscarJoin.exe**).
-4. Leave **Breakwater Island (Internet)** selected and click the gold **Join** button. The game opens automatically. Keep the launcher open while you play.
+1. **[Download Rainscar](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.26/Rainscar-Setup.exe)** and open **Rainscar-Setup.exe** from your Downloads folder.
+2. Click **Install**. Leave **Open Rainscar** checked and click **Finish**.
+3. Leave **Breakwater Island (Internet)** selected and click the gold **Join** button. Keep the launcher open while you play.
+
+**Next time, double-click Rainscar on your desktop.** It checks for updates automatically.
 
 <p align="center">
   <img src="images/join.png" width="460" alt="The launcher with Breakwater Island selected. Click the gold Join button on the right.">
 </p>
-
-**Already playing?** Close the game and launcher, then open **RainscarJoin** again. It checks for updates for you.
 
 ## Your first day on the island
 
@@ -43,15 +42,15 @@
 
 **Go island hopping.** Press **M** to find Sunfall Cay, Mossback Isle and Ember Key. Swim out until you see **Launch sailboat**, then tap **E**. Look for new dinosaurs and resources on each shore.
 
-<p align="center"><b><a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.26/Rainscar-Client-0.26.zip">Download Rainscar for Windows</a></b></p>
+<p align="center"><b><a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.26/Rainscar-Setup.exe">Download Rainscar for Windows</a></b></p>
 
 <details>
 <summary><b>Need help getting in?</b></summary>
 
 - **Can't find the download?** Press **Ctrl + J** in your browser and choose **Show in folder** next to Rainscar.
-- **See another folder with the same name?** Open it until you see **RainscarJoin** and **Game** together. Keep them together.
-- **Downloaded a folder called rainscar-client-main?** That's the GitHub page. [Get the game here](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.26/Rainscar-Client-0.26.zip).
+- **Already have the game?** Run the installer once to add the desktop shortcut. Your existing launcher still works.
+- **Can't find the shortcut?** Open **Start** and search for **Rainscar**. If another shortcut already had that name, look for **Rainscar Play**.
+- **Got a ZIP instead?** [Get the Windows installer here](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.26/Rainscar-Setup.exe).
 - **Disconnected?** Click **Join** again. If the island is offline, try again later.
-- **Still on version 0.13 or earlier?** Download the game above and extract it into a new folder once.
 
 </details>
