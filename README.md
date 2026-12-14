@@ -3,13 +3,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.28/Rainscar-Setup.exe"><img src="images/download.png" width="350" alt="Download Rainscar for Windows"></a><br>
+  <a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.29/Rainscar-Setup.exe"><img src="images/download.png" width="350" alt="Download Rainscar for Windows"></a><br>
   <sub>Windows 10 or 11 · 64-bit · 147 MB</sub>
 </p>
 
 ## Join your friends on Breakwater Island
 
-1. **[Download Rainscar](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.28/Rainscar-Setup.exe)** and open **Rainscar-Setup.exe** from your Downloads folder.
+1. **[Download Rainscar](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.29/Rainscar-Setup.exe)** and open **Rainscar-Setup.exe** from your Downloads folder.
 2. Click **Install**. Leave **Open Rainscar** checked and click **Finish**.
 3. Leave **Breakwater Island (Internet)** selected and click the gold **Join** button once. Let the game load and keep the launcher open while you play.
 
@@ -26,11 +26,41 @@
   <img src="images/skills.jpg" width="49%" alt="A Warden choosing a Scout skill">
 </p>
 
-**Pick your class.** Start as a Warden, Hunter, Scout or Artisan. Press **L** to mix skills from all four trees. Try a new build for free back in town.
+**Pick your class.** Start as a Warden, Hunter, Scout or Artisan. Press **L** to spend your first four stat points. Press **X** to switch between your attributes and 28 skills. Mix all four trees or try a fresh build for free in town.
 
 **Pack for the trip.** You start with a Tidebow, 18 arrows, two water jars and two meals. You’re safe from PvP and dinosaur bites in town. Shooting and building are disabled inside the safe zone.
 
 **Open PvP starts outside the harbor.** Check the map and watch the warning under your location. If you fall, follow the pack marker to recover your gear. You keep your skills.
+
+## From the sky to the seafloor
+
+<img src="images/skywing.jpg" width="100%" alt="Soaring toward the harbor under a striped skywing">
+
+**Catch the wind.** Press **G** under open sky or **E** when you see Deploy skywing. Steer with your mouse. Hold **Space** to climb and **C** to dive. Glide to the beach or press **E** to fold your wing.
+
+<p align="center">
+  <img src="images/habitat.jpg" width="49%" alt="A reef habitat in the blue water">
+  <img src="images/inside.jpg" width="49%" alt="A school of fish passing the windows of an underwater home">
+</p>
+
+**Wake up with the fish.** At Crafting 4, forge a reef habitat and equip it from your inventory. Dive at least four metres and place it over a clear patch of seabed. Press **E** to enter. Catch your breath, furnish the room and watch the fish swim by.
+
+## Build a character that fits your crew
+
+<p align="center">
+  <img src="images/attributes.jpg" width="49%" alt="A survivor previewing what another point of Weight will do">
+  <img src="images/artisan.jpg" width="49%" alt="The Artisan skill tree with Metalsmith unlocked">
+</p>
+
+**Make every point count.** A little more Stamina can get you over the ridge. Strength helps you in a brawl. Weight lets you haul more ore, and Fortitude helps you get it home. Get two more attribute points every level up to 30.
+
+**Find the good stuff.** Press **K** then **2** to see the Foundry. Place an Ember forge outside town. Sail to Ember Key for ore, visit Mossback Isle for Skybloom and bring a pick to the violet seams on Cinder Cone.
+
+<img src="images/foundry.jpg" width="100%" alt="Foundry recipes and materials for an auto-turret">
+
+**Keep watch while you’re away.** Reach Crafting 6 and learn Metalsmith to craft an auto-turret. Place it at camp and press **E** with a flux cell in your pack to charge it. It guards against other players until the charge runs out. Keep your valuables in a private strongbox.
+
+**Log in before seven days pass.** After seven full days away from Breakwater Island, your buildings, defenses and stored supplies disappear. Your character, backpack and XP stay with you.
 
 ## Your first day on the island
 
@@ -55,7 +85,7 @@
 
 **Go island hopping.** Press **M** to find Sunfall Cay, Mossback Isle and Ember Key. Swim out until you see **Launch sailboat**, then tap **E**. Look for new dinosaurs and resources on each shore.
 
-<p align="center"><b><a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.28/Rainscar-Setup.exe">Download Rainscar for Windows</a></b></p>
+<p align="center"><b><a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.29/Rainscar-Setup.exe">Download Rainscar for Windows</a></b></p>
 
 <details>
 <summary><b>Need help getting in?</b></summary>
@@ -63,7 +93,7 @@
 - **Can't find the download?** Press **Ctrl + J** in your browser and choose **Show in folder** next to Rainscar.
 - **Already have the game?** Run the installer once to add the desktop shortcut. Your existing launcher still works.
 - **Can't find the shortcut?** Open **Start** and search for **Rainscar**. If another shortcut already had that name, look for **Rainscar Play**.
-- **Got a ZIP instead?** [Get the Windows installer here](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.28/Rainscar-Setup.exe).
+- **Got a ZIP instead?** [Get the Windows installer here](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.29/Rainscar-Setup.exe).
 - **Disconnected?** Click **Join** again. If the island is offline, try again later.
 
 </details>
