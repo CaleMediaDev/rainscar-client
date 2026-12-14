@@ -3,13 +3,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.37/Rainscar-Setup.exe"><img src="images/download.png" width="350" alt="Download Rainscar for Windows"></a><br>
+  <a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.38/Rainscar-Setup.exe"><img src="images/download.png" width="350" alt="Download Rainscar for Windows"></a><br>
   <sub>Windows 10 or 11 · 64-bit · 147 MB</sub>
 </p>
 
 ## Join your friends on Breakwater Island
 
-1. **[Download Rainscar](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.37/Rainscar-Setup.exe)** and open **Rainscar-Setup.exe** from your Downloads folder.
+1. **[Download Rainscar](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.38/Rainscar-Setup.exe)** and open **Rainscar-Setup.exe** from your Downloads folder.
 2. Click **Install**. Leave **Open Rainscar** checked and click **Finish**.
 3. Leave **Breakwater Island (Internet)** selected and click the gold **Join** button once. Let the game load and keep the launcher open while you play.
 
@@ -31,6 +31,27 @@
 **Pack for the trip.** You start with a Tidebow, 18 arrows, two water jars and two meals. You’re safe from PvP and dinosaur bites in town. Shooting and building are disabled inside the safe zone.
 
 **Open PvP starts outside the harbor.** Check the map and watch the warning under your location. If you fall, follow the pack marker to recover your gear. You keep your skills and equipped armor.
+
+## Raise your colors
+
+<img src="images/bridge.jpg" width="100%" alt="A stone keep, lit gatehouse and lowered drawbridge on Breakwater Island">
+
+**Find a patch of land beyond the safe harbor.** Press **J**, choose **7 Forts** or **8 Works**, and start building. Press **T** to rotate a piece. Place a foundation first and aim at an edge to snap on a gate or drawbridge.
+
+<p align="center">
+  <img src="images/stockade.jpg" width="49%" alt="A timber settlement with thatch roofs and a log palisade">
+  <img src="images/alloy.jpg" width="49%" alt="An alloy fortress with twin watchtowers">
+</p>
+
+- **Take the high ground.** Press **E** next to a watchtower to climb. Press it again to come back down.
+- **Pick a crest.** Place a banner and open **O → Tribe → Tribe banner**. Mix your own colors, pick the stitching and choose **Raise these colors**. The leader’s design flies over the whole tribe.
+- **Light up the yard.** Put a flux cell in a generator with **E**. One cell runs lights and alloy gates within 18 meters for 30 minutes. Switch the generator off to save fuel.
+- **Keep an eye on the gate.** Rivals can break gates and drawbridges even when your tribe is offline. Select wood for bridges and timber gates, stone for castle gates or metal for alloy gates. Press **E** to repair.
+
+<p align="center">
+  <img src="images/lights.jpg" width="49%" alt="A running generator and warm electric lights at a castle gate">
+  <img src="images/heraldry.jpg" width="49%" alt="Choosing colors, thread and an emblem for the tribe">
+</p>
 
 ## Your first flight
 
@@ -183,7 +204,7 @@ Going from the volcano to the reef? Try a **Dune** hood for the heat and **Reef*
 
 **Go island hopping.** Press **M** to find Sunfall Cay, Mossback Isle and Ember Key. Swim out until you see **Launch sailboat**, then tap **E**. Look for new dinosaurs and resources on each shore.
 
-<p align="center"><b><a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.37/Rainscar-Setup.exe">Download Rainscar for Windows</a></b></p>
+<p align="center"><b><a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.38/Rainscar-Setup.exe">Download Rainscar for Windows</a></b></p>
 
 <details>
 <summary><b>Need help getting in?</b></summary>
@@ -191,7 +212,7 @@ Going from the volcano to the reef? Try a **Dune** hood for the heat and **Reef*
 - **Can't find the download?** Press **Ctrl + J** in your browser and choose **Show in folder** next to Rainscar.
 - **Already have the game?** Run the installer once to add the desktop shortcut. Your existing launcher still works.
 - **Can't find the shortcut?** Open **Start** and search for **Rainscar**. If another shortcut already had that name, look for **Rainscar Play**.
-- **Got a ZIP instead?** [Get the Windows installer here](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.37/Rainscar-Setup.exe).
+- **Got a ZIP instead?** [Get the Windows installer here](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.38/Rainscar-Setup.exe).
 - **Disconnected?** Click **Join** again. If the island is offline, try again later.
 
 </details>
