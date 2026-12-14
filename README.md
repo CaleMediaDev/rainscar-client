@@ -3,13 +3,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.34/Rainscar-Setup.exe"><img src="images/download.png" width="350" alt="Download Rainscar for Windows"></a><br>
+  <a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.35/Rainscar-Setup.exe"><img src="images/download.png" width="350" alt="Download Rainscar for Windows"></a><br>
   <sub>Windows 10 or 11 · 64-bit · 147 MB</sub>
 </p>
 
 ## Join your friends on Breakwater Island
 
-1. **[Download Rainscar](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.34/Rainscar-Setup.exe)** and open **Rainscar-Setup.exe** from your Downloads folder.
+1. **[Download Rainscar](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.35/Rainscar-Setup.exe)** and open **Rainscar-Setup.exe** from your Downloads folder.
 2. Click **Install**. Leave **Open Rainscar** checked and click **Finish**.
 3. Leave **Breakwater Island (Internet)** selected and click the gold **Join** button once. Let the game load and keep the launcher open while you play.
 
@@ -31,6 +31,26 @@
 **Pack for the trip.** You start with a Tidebow, 18 arrows, two water jars and two meals. You’re safe from PvP and dinosaur bites in town. Shooting and building are disabled inside the safe zone.
 
 **Open PvP starts outside the harbor.** Check the map and watch the warning under your location. If you fall, follow the pack marker to recover your gear. You keep your skills and equipped armor.
+
+## The Lost Sanctuaries
+
+<p align="center">
+  <img src="images/oracle.jpg" width="49%" alt="The Brass Oracle beneath a carved arch in the Temple of Echoes">
+  <img src="images/heart.jpg" width="49%" alt="The Furnace Heart floats above the lava channels in Basalt Cave">
+</p>
+
+**Press O and choose Dungeons.** Track the Temple of Echoes for your first trip. Read the southern stone, match its clues to the three seals and follow the passage north. Keep an eye on the floor when the guardian wakes.
+
+Try the **Hall of Tides** for a trickier inscription, or brave the lava channels in the **Molten Vault** for Volcanite. Go solo or bring friends. If two players break opposite wards, the guardian freezes for six seconds.
+
+<p align="center">
+  <img src="images/wreck.jpg" width="49%" alt="A long-necked swimmer passing over one of two shipwrecks">
+  <img src="images/drowned.jpg" width="49%" alt="The Leviathan Eye in the Drowned Court">
+</p>
+
+**Dive south of the harbor** to find the Drowned Court. Salvage king pearls from two sunken ships and battle the Leviathan Eye. Its blueprint lets you forge a relic that doubles your diving time.
+
+Win all four blueprints and visit an Ember forge. Open **O → Relics** to craft and wear your favorite alongside your armor.
 
 ## Find your tribe
 
@@ -128,7 +148,7 @@ Going from the volcano to the reef? Try a **Dune** hood for the heat and **Reef*
 
 **Go island hopping.** Press **M** to find Sunfall Cay, Mossback Isle and Ember Key. Swim out until you see **Launch sailboat**, then tap **E**. Look for new dinosaurs and resources on each shore.
 
-<p align="center"><b><a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.34/Rainscar-Setup.exe">Download Rainscar for Windows</a></b></p>
+<p align="center"><b><a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.35/Rainscar-Setup.exe">Download Rainscar for Windows</a></b></p>
 
 <details>
 <summary><b>Need help getting in?</b></summary>
@@ -136,7 +156,7 @@ Going from the volcano to the reef? Try a **Dune** hood for the heat and **Reef*
 - **Can't find the download?** Press **Ctrl + J** in your browser and choose **Show in folder** next to Rainscar.
 - **Already have the game?** Run the installer once to add the desktop shortcut. Your existing launcher still works.
 - **Can't find the shortcut?** Open **Start** and search for **Rainscar**. If another shortcut already had that name, look for **Rainscar Play**.
-- **Got a ZIP instead?** [Get the Windows installer here](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.34/Rainscar-Setup.exe).
+- **Got a ZIP instead?** [Get the Windows installer here](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.35/Rainscar-Setup.exe).
 - **Disconnected?** Click **Join** again. If the island is offline, try again later.
 
 </details>
