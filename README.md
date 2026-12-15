@@ -3,15 +3,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.54/Dinos-and-War-Setup.exe"><img src="images/download.png" width="350" alt="Download Dinos and War for Windows"></a><br>
-  <sub>Windows 10 or 11 · 64-bit · 161 MB</sub>
+  <a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.55/Dinos-and-War-Setup.exe"><img src="images/download.png" width="350" alt="Download Dinos and War for Windows"></a><br>
+  <sub>Windows 10 or 11 · 64-bit · 162 MB</sub>
 </p>
 
 ## Join your friends on Breakwater Island
 
 **Up to 100 players can share the island.** Bring your tribe, race to the ruins or meet up for a trade on the pier. If the island is full, try joining again when a spot opens.
 
-1. **[Download Dinos and War](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.54/Dinos-and-War-Setup.exe)** and open **Dinos-and-War-Setup.exe** from your Downloads folder.
+1. **[Download Dinos and War](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.55/Dinos-and-War-Setup.exe)** and open **Dinos-and-War-Setup.exe** from your Downloads folder.
 2. Click **Install**. Leave **Open Dinos and War** checked and click **Finish**.
 3. Leave **Breakwater Island (Internet)** selected and click the gold **Join** button once. Let the game load and keep the launcher open while you play.
 
@@ -21,6 +21,21 @@
 
 <p align="center">
   <img src="images/join.png" width="460" alt="The launcher with Breakwater Island selected. Click the gold Join button on the right.">
+</p>
+
+## A seat at the table
+
+<p align="center"><img src="images/crew-table.jpg" width="100%" alt="Six players seated around the poker table with their dealer"></p>
+
+Pull up a chair with **E** or **Interact**. Watch your friends play and keep an eye on the dealer. Press **Tab** or **X** to swap between your seat and the full table view.
+
+**Want to host poker night at your castle?** Reach Crafting 10, learn Metalsmith and head to an Ember forge. Look under **Building → Interiors → Games** for blackjack, Texas Hold’em and roulette. Bring forged metal, Cindrium and a haul from the dungeons. Chairs and a dealer come with every table.
+
+Anyone who gets to your table can play with their own gold. Hold’em is a shared game for two to six players. Blackjack and roulette seat four, with separate hands or spins for each player. Outside the harbor, PvP is still on.
+
+<p align="center">
+  <img src="images/seated.jpg" width="49%" alt="Playing a hand from a seat facing the dealer">
+  <img src="images/tables-kit.jpg" width="49%" alt="The three table plans in the building menu">
 </p>
 
 ## Meet up at The Gilded Fin
@@ -379,7 +394,7 @@ Going from the volcano to the reef? Try a **Dune** hood for the heat and **Reef*
 
 **Go island hopping.** Press **M** to find Sunfall Cay, Mossback Isle and Ember Key. Swim out until you see **Launch sailboat**, then tap **E**. Look for new dinosaurs and resources on each shore.
 
-<p align="center"><b><a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.54/Dinos-and-War-Setup.exe">Download Dinos and War for Windows</a></b></p>
+<p align="center"><b><a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.55/Dinos-and-War-Setup.exe">Download Dinos and War for Windows</a></b></p>
 
 <details>
 <summary><b>Need help getting in?</b></summary>
@@ -387,7 +402,7 @@ Going from the volcano to the reef? Try a **Dune** hood for the heat and **Reef*
 - **Can't find the download?** Press **Ctrl + J** in your browser and choose **Show in folder** next to Dinos and War.
 - **Already have the game?** Run the installer once to add the desktop shortcut. Your existing launcher still works.
 - **Can't find the shortcut?** Open **Start** and search for **Dinos and War**. If another shortcut already had that name, look for **Dinos and War Play**.
-- **Got a ZIP instead?** [Get the Windows installer here](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.54/Dinos-and-War-Setup.exe).
+- **Got a ZIP instead?** [Get the Windows installer here](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.55/Dinos-and-War-Setup.exe).
 - **Disconnected?** Click **Join** again. If the island is offline, try again later.
 
 </details>
