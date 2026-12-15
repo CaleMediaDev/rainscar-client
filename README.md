@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.58/Dinos-and-War-Setup.exe"><img src="images/download.png" width="350" alt="Download Dinos and War for Windows"></a><br>
+  <a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.59/Dinos-and-War-Setup.exe"><img src="images/download.png" width="350" alt="Download Dinos and War for Windows"></a><br>
   <sub>Windows 10 or 11 · 64-bit · 174 MB</sub>
 </p>
 
@@ -11,7 +11,7 @@
 
 **Up to 100 players can share the island.** Bring your tribe, race to the ruins or meet up for a trade on the pier. If the island is full, try joining again when a spot opens.
 
-1. **[Download Dinos and War](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.58/Dinos-and-War-Setup.exe)** and open **Dinos-and-War-Setup.exe** from your Downloads folder.
+1. **[Download Dinos and War](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.59/Dinos-and-War-Setup.exe)** and open **Dinos-and-War-Setup.exe** from your Downloads folder.
 2. Click **Install**. Leave **Open Dinos and War** checked and click **Finish**.
 3. Leave **Breakwater Island (Internet)** selected and click the gold **Join** button once. Let the game load and keep the launcher open while you play.
 
@@ -22,6 +22,18 @@
 <p align="center">
   <img src="images/join.png" width="460" alt="The launcher with Breakwater Island selected. Click the gold Join button on the right.">
 </p>
+
+## Meet Bram Ashford
+
+<p align="center"><img src="images/ashford-forge.jpg" width="100%" alt="Bram in his leather apron beside the glowing forge at Breakwater Harbor"></p>
+
+See the sparks across the plaza from Mara? That’s **Bram’s Forge**. Walk up to Bram and press **E** or **Xbox X** on Classic. Trade spare gear and materials for gold, pick up a common weapon or get a suit of hide armor one piece at a time.
+
+**Saving up for your first Rare sword?** Bring 4 forged metal, 2 pelts, 2 sea glass and 48 gold for **Coalheart**. Bram hands it over as soon as you pay. There are eight designs to chase. **Light** uses less stamina and **Keen** gives you a 12% critical chance. Epic and Mythic finds still come from chests.
+
+<p align="center"><img src="images/ashford-order.jpg" width="100%" alt="Bram’s commission book showing the materials and labor fee for Coalheart"></p>
+
+Out exploring? Open **O → Harbor → Bram Ashford** to check the supplies you need and mark his forge on your compass. Use **Q / R** or **LB / RB** to switch tabs. Press **Enter** or **A** once to review and again to confirm.
 
 ## Take the high ground
 
@@ -434,7 +446,7 @@ Going from the volcano to the reef? Try a **Dune** hood for the heat and **Reef*
 
 **Go island hopping.** Press **M** to find Sunfall Cay, Mossback Isle and Ember Key. Swim out until you see **Launch sailboat**, then tap **E**. Look for new dinosaurs and resources on each shore.
 
-<p align="center"><b><a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.58/Dinos-and-War-Setup.exe">Download Dinos and War for Windows</a></b></p>
+<p align="center"><b><a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.59/Dinos-and-War-Setup.exe">Download Dinos and War for Windows</a></b></p>
 
 <details>
 <summary><b>Need help getting in?</b></summary>
@@ -442,7 +454,7 @@ Going from the volcano to the reef? Try a **Dune** hood for the heat and **Reef*
 - **Can't find the download?** Press **Ctrl + J** in your browser and choose **Show in folder** next to Dinos and War.
 - **Already have the game?** Run the installer once to add the desktop shortcut. Your existing launcher still works.
 - **Can't find the shortcut?** Open **Start** and search for **Dinos and War**. If another shortcut already had that name, look for **Dinos and War Play**.
-- **Got a ZIP instead?** [Get the Windows installer here](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.58/Dinos-and-War-Setup.exe).
+- **Got a ZIP instead?** [Get the Windows installer here](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.59/Dinos-and-War-Setup.exe).
 - **Disconnected?** Click **Join** again. If the island is offline, try again later.
 
 </details>
