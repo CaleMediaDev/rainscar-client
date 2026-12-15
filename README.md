@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.55/Dinos-and-War-Setup.exe"><img src="images/download.png" width="350" alt="Download Dinos and War for Windows"></a><br>
+  <a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.56/Dinos-and-War-Setup.exe"><img src="images/download.png" width="350" alt="Download Dinos and War for Windows"></a><br>
   <sub>Windows 10 or 11 · 64-bit · 162 MB</sub>
 </p>
 
@@ -11,7 +11,7 @@
 
 **Up to 100 players can share the island.** Bring your tribe, race to the ruins or meet up for a trade on the pier. If the island is full, try joining again when a spot opens.
 
-1. **[Download Dinos and War](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.55/Dinos-and-War-Setup.exe)** and open **Dinos-and-War-Setup.exe** from your Downloads folder.
+1. **[Download Dinos and War](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.56/Dinos-and-War-Setup.exe)** and open **Dinos-and-War-Setup.exe** from your Downloads folder.
 2. Click **Install**. Leave **Open Dinos and War** checked and click **Finish**.
 3. Leave **Breakwater Island (Internet)** selected and click the gold **Join** button once. Let the game load and keep the launcher open while you play.
 
@@ -23,7 +23,7 @@
   <img src="images/join.png" width="460" alt="The launcher with Breakwater Island selected. Click the gold Join button on the right.">
 </p>
 
-## A seat at the table
+## One table, one round
 
 <p align="center"><img src="images/crew-table.jpg" width="100%" alt="Six players seated around the poker table with their dealer"></p>
 
@@ -31,7 +31,7 @@ Pull up a chair with **E** or **Interact**. Watch your friends play and keep an 
 
 **Want to host poker night at your castle?** Reach Crafting 10, learn Metalsmith and head to an Ember forge. Look under **Building → Interiors → Games** for blackjack, Texas Hold’em and roulette. Bring forged metal, Cindrium and a haul from the dungeons. Chairs and a dealer come with every table.
 
-Anyone who gets to your table can play with their own gold. Hold’em is a shared game for two to six players. Blackjack and roulette seat four, with separate hands or spins for each player. Outside the harbor, PvP is still on.
+Anyone who gets to your table can play with their own gold. Hold’em is a shared game for two to six players. Blackjack and roulette seat four. The first bet starts a **12-second countdown** for everyone. Outside the harbor, PvP is still on.
 
 <p align="center">
   <img src="images/seated.jpg" width="49%" alt="Playing a hand from a seat facing the dealer">
@@ -47,12 +47,18 @@ Anyone who gets to your table can play with their own gold. Hold’em is a share
 Walk inland from the pier and follow the gold lights across the square. Leave your mount outside, face a table and press **E** or your **Interact** button. The hall is in the safe zone.
 
 <p align="center">
-  <img src="images/fin-blackjack.jpg" width="32%" alt="A blackjack hand against the dealer">
+  <img src="images/shared-deal.jpg" width="32%" alt="Blackjack with one shared dealer and four players">
   <img src="images/fin-holdem.jpg" width="32%" alt="A six-player Texas Hold'em hand at the turn">
-  <img src="images/fin-roulette.jpg" width="32%" alt="The single-zero roulette wheel">
+  <img src="images/shared-spin.jpg" width="32%" alt="Four bets on one spin of the wheel">
 </p>
 
-**Left for blackjack. Right for roulette.** In the middle, grab a friend for no-limit Texas Hold’em. Two to six players can join each poker table. The blinds are 1 and 2 gold. If you leave mid-hand, you fold unless you’re all-in.
+**Left for blackjack.** Everyone draws from one deck against the same dealer. You get 25 seconds per decision. Watch your friends hit or stand, then see the dealer turn over the hidden card. Leaving or timing out stands your hand.
+
+**Right for roulette.** Put your gold on a color, a number or another bet. When the countdown ends, one spin decides every wager at your table. Watch for the gold highlights to see who won.
+
+**Get there late?** Watch the round and join the next one. Confirmed wagers still count if you leave. These rules work at home tables too.
+
+**In the middle, grab a friend for no-limit Texas Hold’em.** Two to six players can join each poker table. The blinds are 1 and 2 gold. If you leave mid-hand, you fold unless you’re all-in.
 
 **Pick a stake.** Use the arrows or D-pad to choose a row. On the gold row, type a number or press Enter or A to change the step size. Confirm twice to wager. You can lose everything you stake. Only in-game gold is used.
 
@@ -394,7 +400,7 @@ Going from the volcano to the reef? Try a **Dune** hood for the heat and **Reef*
 
 **Go island hopping.** Press **M** to find Sunfall Cay, Mossback Isle and Ember Key. Swim out until you see **Launch sailboat**, then tap **E**. Look for new dinosaurs and resources on each shore.
 
-<p align="center"><b><a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.55/Dinos-and-War-Setup.exe">Download Dinos and War for Windows</a></b></p>
+<p align="center"><b><a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.56/Dinos-and-War-Setup.exe">Download Dinos and War for Windows</a></b></p>
 
 <details>
 <summary><b>Need help getting in?</b></summary>
@@ -402,7 +408,7 @@ Going from the volcano to the reef? Try a **Dune** hood for the heat and **Reef*
 - **Can't find the download?** Press **Ctrl + J** in your browser and choose **Show in folder** next to Dinos and War.
 - **Already have the game?** Run the installer once to add the desktop shortcut. Your existing launcher still works.
 - **Can't find the shortcut?** Open **Start** and search for **Dinos and War**. If another shortcut already had that name, look for **Dinos and War Play**.
-- **Got a ZIP instead?** [Get the Windows installer here](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.55/Dinos-and-War-Setup.exe).
+- **Got a ZIP instead?** [Get the Windows installer here](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.56/Dinos-and-War-Setup.exe).
 - **Disconnected?** Click **Join** again. If the island is offline, try again later.
 
 </details>
