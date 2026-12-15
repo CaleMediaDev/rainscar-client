@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.42/Dinos-and-War-Setup.exe"><img src="images/download.png" width="350" alt="Download Dinos and War for Windows"></a><br>
+  <a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.43/Dinos-and-War-Setup.exe"><img src="images/download.png" width="350" alt="Download Dinos and War for Windows"></a><br>
   <sub>Windows 10 or 11 · 64-bit · 147 MB</sub>
 </p>
 
@@ -11,7 +11,7 @@
 
 **Up to 100 players can share the island.** Bring your tribe, race to the ruins or meet up for a trade on the pier. If the island is full, try joining again when a spot opens.
 
-1. **[Download Dinos and War](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.42/Dinos-and-War-Setup.exe)** and open **Dinos-and-War-Setup.exe** from your Downloads folder.
+1. **[Download Dinos and War](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.43/Dinos-and-War-Setup.exe)** and open **Dinos-and-War-Setup.exe** from your Downloads folder.
 2. Click **Install**. Leave **Open Dinos and War** checked and click **Finish**.
 3. Leave **Breakwater Island (Internet)** selected and click the gold **Join** button once. Let the game load and keep the launcher open while you play.
 
@@ -22,6 +22,24 @@
 <p align="center">
   <img src="images/join.png" width="460" alt="The launcher with Breakwater Island selected. Click the gold Join button on the right.">
 </p>
+
+## A cottage by the waterfall or a castle on the hill?
+
+<p align="center">
+  <img src="images/keep.jpg" width="49%" alt="A castle with copper spires, a royal arch and a stone parapet">
+  <img src="images/villa.jpg" width="49%" alt="A two-story timber house and a garden of blossom trees">
+</p>
+
+**Press J, then C.** Switch between Original plans, Architecture and Home & garden. Pick from 176 building plans. Press **H** to craft five of a piece, or **Enter** for one. Turn it with **T** and click to place.
+
+**Want an upstairs room?** Place two foundations side by side. Point the high end of the stairs on one foundation toward the other. Place a Loft floor or Keep floor above the second foundation. Leave the opening above the stairs clear, walk up and build the next story.
+
+<p align="center">
+  <img src="images/hall.jpg" width="49%" alt="A furnished reading room with parquet flooring">
+  <img src="images/roofs.jpg" width="49%" alt="Roof options including a glasshouse, copper spire and bell tower">
+</p>
+
+**Make it yours.** Try twin lancets and crenels on your keep, or pair a bay window with a rose garden. Tuck a library under the beams. Furniture and planting pieces are decorative, so keep your working forge and storage nearby. These sample builds were staged in the game to show what the pieces look like together.
 
 ## Gold on the docks
 
@@ -81,7 +99,7 @@
 
 <img src="images/bridge.jpg" width="100%" alt="A stone keep, lit gatehouse and lowered drawbridge on Breakwater Island">
 
-**Find a patch of land beyond the safe harbor.** Press **J**, choose **7 Forts** or **8 Works**, and start building. Press **T** to rotate a piece. Place a foundation first and aim at an edge to snap on a gate or drawbridge.
+**Find a patch of land beyond the safe harbor.** Press **J**, choose **Original plans** and then **7 Forts** or **8 Works**, and start building. Press **T** to rotate a piece. Place a foundation first and aim at an edge to snap on a gate or drawbridge.
 
 <p align="center">
   <img src="images/stockade.jpg" width="49%" alt="A timber settlement with thatch roofs and a log palisade">
@@ -249,7 +267,7 @@ Going from the volcano to the reef? Try a **Dune** hood for the heat and **Reef*
 
 **Go island hopping.** Press **M** to find Sunfall Cay, Mossback Isle and Ember Key. Swim out until you see **Launch sailboat**, then tap **E**. Look for new dinosaurs and resources on each shore.
 
-<p align="center"><b><a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.42/Dinos-and-War-Setup.exe">Download Dinos and War for Windows</a></b></p>
+<p align="center"><b><a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.43/Dinos-and-War-Setup.exe">Download Dinos and War for Windows</a></b></p>
 
 <details>
 <summary><b>Need help getting in?</b></summary>
@@ -257,7 +275,7 @@ Going from the volcano to the reef? Try a **Dune** hood for the heat and **Reef*
 - **Can't find the download?** Press **Ctrl + J** in your browser and choose **Show in folder** next to Dinos and War.
 - **Already have the game?** Run the installer once to add the desktop shortcut. Your existing launcher still works.
 - **Can't find the shortcut?** Open **Start** and search for **Dinos and War**. If another shortcut already had that name, look for **Dinos and War Play**.
-- **Got a ZIP instead?** [Get the Windows installer here](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.42/Dinos-and-War-Setup.exe).
+- **Got a ZIP instead?** [Get the Windows installer here](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.43/Dinos-and-War-Setup.exe).
 - **Disconnected?** Click **Join** again. If the island is offline, try again later.
 
 </details>
