@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.56/Dinos-and-War-Setup.exe"><img src="images/download.png" width="350" alt="Download Dinos and War for Windows"></a><br>
+  <a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.57/Dinos-and-War-Setup.exe"><img src="images/download.png" width="350" alt="Download Dinos and War for Windows"></a><br>
   <sub>Windows 10 or 11 · 64-bit · 162 MB</sub>
 </p>
 
@@ -11,7 +11,7 @@
 
 **Up to 100 players can share the island.** Bring your tribe, race to the ruins or meet up for a trade on the pier. If the island is full, try joining again when a spot opens.
 
-1. **[Download Dinos and War](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.56/Dinos-and-War-Setup.exe)** and open **Dinos-and-War-Setup.exe** from your Downloads folder.
+1. **[Download Dinos and War](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.57/Dinos-and-War-Setup.exe)** and open **Dinos-and-War-Setup.exe** from your Downloads folder.
 2. Click **Install**. Leave **Open Dinos and War** checked and click **Finish**.
 3. Leave **Breakwater Island (Internet)** selected and click the gold **Join** button once. Let the game load and keep the launcher open while you play.
 
@@ -22,6 +22,23 @@
 <p align="center">
   <img src="images/join.png" width="460" alt="The launcher with Breakwater Island selected. Click the gold Join button on the right.">
 </p>
+
+## Build your keep
+
+<p align="center"><img src="images/build-mode.jpg" width="100%" alt="Lining up a twin stone window in a seaside keep, with the Castle set on the quick bar"></p>
+
+**Start with a cabin or go straight for a castle.** Find open ground beyond the safe harbor. Press **J** or open **Y → Building** on Xbox. Press **Space** or click the left stick to cycle to **House** or **Castle**, then choose your first foundation. **Enter** or **A** lifts the camera. Preview as many pieces as you like. You spend supplies only when you place one.
+
+<p align="center">
+  <img src="images/house-roof.jpg" width="49%" alt="Finishing a timber house with a red gable roof">
+  <img src="images/castle-palette.jpg" width="49%" alt="Eight castle pieces with material costs and a button to save favorites">
+</p>
+
+**Get the corners right.** Aim at the rim of a floor to snap a wall into place. Turn it with **T** or **D-pad up**. Use **Q / R** or **D-pad left / right** to change sets. Switch pieces with the wheel or bumpers, then **click** or pull **RT** to place. Use **Space** or **A** to pin a spot or let go. For a second story, leave one tile clear for the stairs and put a loft floor on the next tile.
+
+**Spot trouble before the next raid.** Press **E** or **X** while building. Look for damaged walls and open entrances. Stand close to a damaged wall and **click** or pull **RT** to repair it. Press **T** or **D-pad up** in Defense View to pick up the same design for your next piece.
+
+<p align="center"><img src="images/defense-view.jpg" width="100%" alt="Defense View showing a damaged castle gate, its remaining health and the stone cost to repair it"></p>
 
 ## One table, one round
 
@@ -102,7 +119,7 @@ Point at your furniture or a tribemate's piece. Hold **right mouse + E** or **LT
   <img src="images/furniture-move.jpg" width="76%" alt="Rearranging a sofa with the Xbox controller">
 </p>
 
-Building a new room? Aim near a foundation's edge to extend by a full tile. Doors fit nearby frames automatically.
+Building a new room? Aim just beyond a foundation’s edge to extend it. Doors fit nearby frames automatically. **V** or a right-stick click in Build Mode changes the roof view while you work inside.
 
 ## Follow the trail to eight lost places
 
@@ -157,7 +174,7 @@ Open **Settings → Xbox controller**. Pick **Classic**, **Bumper jump** or **Bu
   <img src="images/village.jpg" width="100%" alt="A village square with banners, turrets, a market and a fountain">
 </p>
 
-**400 building plans** are waiting behind **J**. Press **C** to change collections. Start with a foundation, line the street with flower boxes and stalls, then raise a keep above it all. Press **H** to craft five pieces, or **Enter** for one. Turn with **T** and click to place.
+**Search 403 building plans** with **J** and **/**. Try “gable”, “lancet” or “porch”. Press **F** or click the right stick in the library to save up to eight favorites. Switch between your saved pieces and the House, Castle, Fortify, Levels and Furnish sets while you build.
 
 **Want an upstairs room?** Put two foundations side by side. Aim the high end of the stairs toward the second foundation. Put a Loft floor or Keep floor above that one and leave the space over the stairs open.
 
@@ -400,7 +417,7 @@ Going from the volcano to the reef? Try a **Dune** hood for the heat and **Reef*
 
 **Go island hopping.** Press **M** to find Sunfall Cay, Mossback Isle and Ember Key. Swim out until you see **Launch sailboat**, then tap **E**. Look for new dinosaurs and resources on each shore.
 
-<p align="center"><b><a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.56/Dinos-and-War-Setup.exe">Download Dinos and War for Windows</a></b></p>
+<p align="center"><b><a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.57/Dinos-and-War-Setup.exe">Download Dinos and War for Windows</a></b></p>
 
 <details>
 <summary><b>Need help getting in?</b></summary>
@@ -408,7 +425,7 @@ Going from the volcano to the reef? Try a **Dune** hood for the heat and **Reef*
 - **Can't find the download?** Press **Ctrl + J** in your browser and choose **Show in folder** next to Dinos and War.
 - **Already have the game?** Run the installer once to add the desktop shortcut. Your existing launcher still works.
 - **Can't find the shortcut?** Open **Start** and search for **Dinos and War**. If another shortcut already had that name, look for **Dinos and War Play**.
-- **Got a ZIP instead?** [Get the Windows installer here](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.56/Dinos-and-War-Setup.exe).
+- **Got a ZIP instead?** [Get the Windows installer here](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.57/Dinos-and-War-Setup.exe).
 - **Disconnected?** Click **Join** again. If the island is offline, try again later.
 
 </details>
