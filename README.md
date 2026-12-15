@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.46/Dinos-and-War-Setup.exe"><img src="images/download.png" width="350" alt="Download Dinos and War for Windows"></a><br>
+  <a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.47/Dinos-and-War-Setup.exe"><img src="images/download.png" width="350" alt="Download Dinos and War for Windows"></a><br>
   <sub>Windows 10 or 11 · 64-bit · 147 MB</sub>
 </p>
 
@@ -11,7 +11,7 @@
 
 **Up to 100 players can share the island.** Bring your tribe, race to the ruins or meet up for a trade on the pier. If the island is full, try joining again when a spot opens.
 
-1. **[Download Dinos and War](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.46/Dinos-and-War-Setup.exe)** and open **Dinos-and-War-Setup.exe** from your Downloads folder.
+1. **[Download Dinos and War](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.47/Dinos-and-War-Setup.exe)** and open **Dinos-and-War-Setup.exe** from your Downloads folder.
 2. Click **Install**. Leave **Open Dinos and War** checked and click **Finish**.
 3. Leave **Breakwater Island (Internet)** selected and click the gold **Join** button once. Let the game load and keep the launcher open while you play.
 
@@ -21,6 +21,16 @@
 
 <p align="center">
   <img src="images/join.png" width="460" alt="The launcher with Breakwater Island selected. Click the gold Join button on the right.">
+</p>
+
+## Craft from the couch
+
+On Xbox, open **Inventory** (default **Y**) and tap **RB**. Switch between Field kit, Foundry and Farm with **LT / RT**. Use the D-pad or left stick to move the gold highlight. Hold left or right to scroll. Check your pack and come right back to the recipe you picked.
+
+**A** crafts, **X** pins the materials you need, **Y** changes the batch size and **B** closes the menu. In Building, use **Y** to jump between collections and **LT / RT** to change categories.
+
+<p align="center">
+  <img src="images/xbox-crafting.jpg" width="76%" alt="Xbox crafting menu with gold selection, trigger shortcuts and material counts">
 </p>
 
 ## Find a crew or call your tribe
@@ -290,7 +300,7 @@ Going from the volcano to the reef? Try a **Dune** hood for the heat and **Reef*
 
 **Go island hopping.** Press **M** to find Sunfall Cay, Mossback Isle and Ember Key. Swim out until you see **Launch sailboat**, then tap **E**. Look for new dinosaurs and resources on each shore.
 
-<p align="center"><b><a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.46/Dinos-and-War-Setup.exe">Download Dinos and War for Windows</a></b></p>
+<p align="center"><b><a href="https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.47/Dinos-and-War-Setup.exe">Download Dinos and War for Windows</a></b></p>
 
 <details>
 <summary><b>Need help getting in?</b></summary>
@@ -298,7 +308,7 @@ Going from the volcano to the reef? Try a **Dune** hood for the heat and **Reef*
 - **Can't find the download?** Press **Ctrl + J** in your browser and choose **Show in folder** next to Dinos and War.
 - **Already have the game?** Run the installer once to add the desktop shortcut. Your existing launcher still works.
 - **Can't find the shortcut?** Open **Start** and search for **Dinos and War**. If another shortcut already had that name, look for **Dinos and War Play**.
-- **Got a ZIP instead?** [Get the Windows installer here](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.46/Dinos-and-War-Setup.exe).
+- **Got a ZIP instead?** [Get the Windows installer here](https://github.com/CaleMediaDev/rainscar-client/releases/download/v0.47/Dinos-and-War-Setup.exe).
 - **Disconnected?** Click **Join** again. If the island is offline, try again later.
 
 </details>
