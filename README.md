@@ -7,21 +7,19 @@
   <sub>Windows 10 or 11 · 64-bit</sub>
 </p>
 
-## Join your friends on Breakwater Island
+## Join your friends or start a public island
 
-**Up to 100 players can share the island.** Bring your tribe, race to the ruins or meet up for a trade on the pier. If the island is full, try joining again when a spot opens.
+**Each island has room for 100 players at once.** Choose Breakwater for PvP, Haven for PvE or find your friend's island marked **Player Hosted**. Characters and bases stay on their own island.
 
 1. **[Download Dinos and War](https://github.com/CaleMediaDev/rainscar-client/releases/latest/download/Dinos-and-War-Setup.exe)** and open **Dinos-and-War-Setup.exe** from your Downloads folder.
 2. Click **Install**. Leave **Open Dinos and War** checked and click **Finish**.
-3. Leave **Breakwater Island (Internet)** selected and click the gold **Join** button once. Let the game load and keep the launcher open while you play.
+3. Select the same island as your friends and click **Join**. Let the game load and keep the launcher open while you play.
 
 **Returning from Rainscar?** Open your usual shortcut once to update. Your character, tribe and base are still on Breakwater Island. The installer-created shortcut will be renamed **Dinos and War**.
 
 **Next time, double-click Dinos and War on your desktop.** It checks for updates automatically.
 
-<p align="center">
-  <img src="images/join.png" width="460" alt="The launcher with Breakwater Island selected. Click the gold Join button on the right.">
-</p>
+**Want to host?** Select **Host to Public Library** in the launcher, name your island, pick PvP or PvE and launch. Anyone can join while your PC and launcher are online. If you play too, you count toward the 100 spots. [Read the hosting guide](https://dinosandwar.com/beginners-guide.html#hosting).
 
 ## Double-tap A to sail or fly
 
@@ -93,7 +91,7 @@ Pull up a chair with **E** or **Interact**. Watch your friends play and keep an 
 
 **Want to host poker night at your castle?** Reach Crafting 10, learn Metalsmith and head to an Ember forge. Look under **Building → Interiors → Games** for blackjack, Texas Hold’em and roulette. Bring forged metal, Cindrium and a haul from the dungeons. Chairs and a dealer come with every table.
 
-Anyone who gets to your table can play with their own gold. Hold’em is a shared game for two to six players. Blackjack and roulette seat four. The first bet starts a **12-second countdown** for everyone. Outside the harbor, PvP is still on.
+Anyone who gets to your table can play with their own gold. Hold’em is a shared game for two to six players. Blackjack and roulette seat four. The first bet starts a **12-second countdown** for everyone. On PvP islands, rival players can attack you outside the harbor.
 
 <p align="center">
   <img src="images/seated.jpg" width="49%" alt="Playing a hand from a seat facing the dealer">
@@ -265,7 +263,7 @@ Open **Settings → Xbox controller**. Pick **Classic**, **Bumper jump** or **Bu
 
 **Pack for the trip.** You start with a Tidebow, 18 arrows, two water jars and two meals. You’re safe from PvP and dinosaur bites in town. Shooting and building are disabled inside the safe zone.
 
-**Open PvP starts outside the harbor.** Check the map and watch the warning under your location. If you fall, follow the pack marker to recover your gear. You keep your skills and equipped armor.
+**On PvP islands, open combat starts outside the harbor.** Check the map and watch the warning under your location. If you fall, follow the pack marker to recover your gear. You keep your skills and equipped armor.
 
 ## Three dungeons to Master Lockpick
 
@@ -426,7 +424,7 @@ Going from the volcano to the reef? Try a **Dune** hood for the heat and **Reef*
 
 **Keep watch while you’re away.** Reach Crafting 6 and learn Metalsmith to craft an auto-turret. Place it at camp and press **E** with a flux cell in your pack to charge it. It guards against other players until the charge runs out. Put strongboxes behind sturdy walls and check for damage when you return.
 
-**Log in before seven days pass.** After seven full days away from Breakwater Island, your buildings, defenses and stored supplies disappear. Your character, backpack and XP stay with you.
+**Log in before seven days pass.** After seven full days away from an island, your buildings, defenses and stored supplies disappear. Your character, backpack and XP stay with you.
 
 ## Pack for the snow
 
